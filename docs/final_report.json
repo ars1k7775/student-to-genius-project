@@ -1,0 +1,13 @@
+{
+  "student": "Суйканен Владислав Юрьевич",
+  "specialization": "Программист",
+  "genius_index": 72.5,
+  "steps_to_genius": 15,
+  "shortest_path": [
+    "База Python",
+    "Графы",
+    "Алгоритм Дейкстры",
+    "Стать Гением"
+  ],
+  "shortest_path_cost": 8
+}
